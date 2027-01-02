@@ -1,3 +1,10 @@
+2027.01.02, v6.2.0
+
+fix:
+- 6c2feb7 userito: file: queue changes and write atomically
+- 5540ee0 userito: mongo: create: new user is not reported as existing
+- 2077fc3 userito: mongo: remove: findOneAndDelete
+
 2026.12.26, v6.1.0
 
 fix:
